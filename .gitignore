@@ -1,0 +1,6 @@
+.import/
+.export/
+.mono/
+.godot/
+.DS_Store
+Thumbs.db

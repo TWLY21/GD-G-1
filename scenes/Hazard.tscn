@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/hazard.gd" id="1_hazard_script"]
+[ext_resource type="Texture2D" path="res://brackeys_platformer_assets/sprites/slime_green.png" id="2_slime_texture"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hazard"]
+size = Vector2(28, 18)
+
+[node name="Hazard" type="Area2D"]
+script = ExtResource("1_hazard_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_hazard")
+position = Vector2(0, 6)
+
+[node name="SlimeSprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_slime_texture")
+region_enabled = true
+region_rect = Rect2(0, 0, 24, 24)
+scale = Vector2(1.5, 1.5)
+

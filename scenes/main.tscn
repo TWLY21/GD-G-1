@@ -1,0 +1,47 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main_script"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main_script")
+
+[node name="Background" type="Node2D" parent="."]
+
+[node name="SkyTop" type="Polygon2D" parent="Background"]
+color = Color(0.44, 0.79, 0.99, 1)
+polygon = PackedVector2Array(-400, -300, 4600, -300, 4600, 430, -400, 430)
+
+[node name="SkyMid" type="Polygon2D" parent="Background"]
+color = Color(0.17, 0.52, 0.86, 1)
+polygon = PackedVector2Array(-400, 360, 4600, 360, 4600, 760, -400, 760)
+
+[node name="SkyBottom" type="Polygon2D" parent="Background"]
+color = Color(0.06, 0.25, 0.57, 1)
+polygon = PackedVector2Array(-400, 700, 4600, 700, 4600, 1400, -400, 1400)
+
+[node name="Decor" type="Node2D" parent="."]
+
+[node name="World" type="Node2D" parent="."]
+
+[node name="Pickups" type="Node2D" parent="."]
+
+[node name="Hazards" type="Node2D" parent="."]
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]
+position = Vector2(120, 620)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="CoinLabel" type="Label" parent="HUD"]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 350.0
+offset_bottom = 44.0
+text = "Coins: 0 / 0"
+
+[node name="InfoLabel" type="Label" parent="HUD"]
+offset_left = 16.0
+offset_top = 46.0
+offset_right = 520.0
+offset_bottom = 74.0
+text = "Collect all coins and avoid slimes."
